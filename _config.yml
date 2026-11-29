@@ -5,6 +5,7 @@ baseurl: ""
 author: Laurenvo Pet Care USA
 lang: en-US
 timezone: America/New_York
+future: true # Sunday runs build at 21:30 EST the day before the post date; without this, Jekyll excludes that day's posts as future-dated (Nov 29, 2026)
 
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
