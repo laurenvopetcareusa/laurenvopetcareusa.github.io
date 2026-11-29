@@ -26,7 +26,7 @@ Do this before the dogs ever meet, because once they are in the house together i
 - **Pick up high-value items.** Remove favourite toys, bones, chews and food bowls from shared spaces. Resource guarding is one of the commonest triggers in a first meeting, and it is entirely preventable.
 - **Give each dog its own space.** A separate sleeping area, separate food and water bowls, and a quiet spot each dog can retreat to — a crate, a gated room, or a pen. The San Diego Humane Society calls this a "success station": a dog-proofed area with food, water, a bed and toys where a dog can rest safely when you cannot supervise.
 - **Set up separate feeding spots.** Do not feed the new dog and the resident dog together at first. Feed them in different rooms or on opposite sides of a baby gate.
-- **Stock the basics.** A second leash and collar, ID tags, food, treats, and a comfortable bed for the new dog. A warm, supportive bed in a quiet corner helps a new dog decompress: Laurenvo's [Orthopedic Dog Sofa Bed – Winter Warm Beds Cushion](https://www.laurenvo.com/product/orthopedic-dog-sofa-bed-winter-warm-beds-cushion/) (from $51.37, verified live Nov 27 — browser to re-check at publish) suits a medium dog and gives stiff or nervous joints a soft place to land. See the full [Dog Care Collection](https://www.laurenvo.com/product-category/dog-care-collection/) for more.
+- **Stock the basics.** A second leash and collar, ID tags, food, treats, and a comfortable bed for the new dog. A warm, supportive bed in a quiet corner helps a new dog decompress: Laurenvo's [Orthopedic Dog Sofa Bed – Winter Warm Beds Cushion](https://www.laurenvo.com/product/orthopedic-dog-sofa-bed-winter-warm-beds-cushion/) (from $51.37) suits a medium dog and gives stiff or nervous joints a soft place to land. See the full [Dog Care Collection](https://www.laurenvo.com/product-category/dog-care-collection/) for more.
 - **Tire the resident dog out first.** A long walk before the meeting takes the edge off excitement and makes a calmer introduction much more likely.
 
 ## Where should the two dogs meet for the first time?
@@ -45,7 +45,7 @@ A parallel walk lets two dogs get used to each other's presence without the pres
 4. Allow a brief, loose-leash sniff only when both dogs are calm — a few seconds, then move on. Avoid nose-to-nose greetings, which can escalate fast.
 5. Keep the leashes loose. A tight leash transmits tension straight down the lead and makes a dog feel trapped.
 
-A front-clip harness helps keep a pulling dog manageable on that first walk: Laurenvo's [Dog Harness, Collar & Leash Set](https://www.laurenvo.com/product/dog-harness-collar-leash-set/) ($93.99, verified live Nov 27 — browser to re-check at publish) spreads pressure across the chest instead of the throat. If your dog drags you down the street, our guide to [stopping leash pulling](https://laurenvopetcareusa.wordpress.com/2026/11/21/stop-your-dog-pulling-on-the-leash/) shows the stop-and-turn method.
+A front-clip harness helps keep a pulling dog manageable on that first walk: Laurenvo's [Dog Harness, Collar & Leash Set](https://www.laurenvo.com/product/dog-harness-collar-leash-set/) ($93.99) spreads pressure across the chest instead of the throat. If your dog drags you down the street, our guide to [stopping leash pulling](https://laurenvopetcareusa.wordpress.com/2026/11/21/stop-your-dog-pulling-on-the-leash/) shows the stop-and-turn method.
 
 ## What body language should you watch for?
 

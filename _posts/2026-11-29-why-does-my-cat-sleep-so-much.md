@@ -51,7 +51,7 @@ Not every increase in sleep is a health problem. Check these first:
 - **A change in routine.** A new family member, a move, a different feeding time, or a new pet in the house can all make a cat withdraw and sleep more while it adjusts. If you have just brought a new dog home, our guide to [introducing a new dog to your home](https://laurenvopetcareusa.github.io/2026/11/29/how-to-introduce-a-new-dog-to-your-home/) covers the slow introduction that keeps both animals calm.
 - **A big meal or a hard play session.** Cats nap after eating and after intense play, just as they would after a hunt.
 
-A short play session before bedtime is the simplest fix for a bored cat — it burns off energy, gives the cat something to "hunt", and helps it settle into a better sleep schedule. Laurenvo's [Smart Self-Rotating Cat Ball Toy](https://www.laurenvo.com/product/smart-self-rotating-cat-ball-toy-usb-rechargeable-interactive-cat-toy/) ($16.27, verified live Nov 27 — browser to re-check at publish) gives a solo cat that pre-bedtime play session without needing you to run the game. See the full [Cat Care Collection](https://www.laurenvo.com/product-category/cat-care-collection/) for more.
+A short play session before bedtime is the simplest fix for a bored cat — it burns off energy, gives the cat something to "hunt", and helps it settle into a better sleep schedule. Laurenvo's [Smart Self-Rotating Cat Ball Toy](https://www.laurenvo.com/product/smart-self-rotating-cat-ball-toy-usb-rechargeable-interactive-cat-toy/) ($16.27) gives a solo cat that pre-bedtime play session without needing you to run the game. See the full [Cat Care Collection](https://www.laurenvo.com/product-category/cat-care-collection/) for more.
 
 ## When is sleeping too much a warning sign?
 
