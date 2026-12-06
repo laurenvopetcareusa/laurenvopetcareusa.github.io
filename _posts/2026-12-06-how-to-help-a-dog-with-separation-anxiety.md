@@ -49,7 +49,7 @@ Dr. Sung keeps treatment simple with a 1-2-3 plan: management first, then traini
 
 Management means changing the day so the dog is less likely to panic in the first place:
 
-- **Exercise every day.** At least 30 minutes of real exercise a day — a long walk, a run, a game of fetch — before you leave. A tired dog copes better than a wired one.
+- **Exercise every day.** At least 30 minutes of real exercise a day — a long walk, a run, a game of fetch — before you leave. A tired dog copes better than a wired one. A comfortable harness keeps those departure walks controlled: Laurenvo's [Dog Harness, Collar & Leash Set](https://www.laurenvo.com/product/dog-harness-collar-leash-set/) ($93.99) spreads pressure across the chest instead of the throat, and the [Dog Care Collection](https://www.laurenvo.com/product-category/dog-care-collection/) has the rest of the training-day essentials.
 - **Rest without you present.** Give the dog time to rest in its own space while you are still home, so being apart stops feeling like an emergency. A comfortable bed in a quiet corner helps: Laurenvo's [Orthopedic Dog Sofa Bed – Winter Warm Beds Cushion](https://www.laurenvo.com/product/orthopedic-dog-sofa-bed-winter-warm-beds-cushion/) (from $51.37) gives a nervous dog a soft, warm place to settle.
 - **Solo play that builds independence.** Puzzle and food toys the dog can work on alone — a stuffed Kong, a snuffle mat — teach the dog that good things happen without you in the room.
 - **Mask the triggers.** White noise or calming music covers the sounds that set a dog off. Classical music played at about 60 beats per minute, mimicking a mother dog's heartbeat, is what behaviourists reach for.
