@@ -36,7 +36,7 @@ A heavily planted, mature 5-gallon tank can support a colony of 20+ shrimp, but 
 - **Plants:** Mosses, Anubias, Bucephalandra and floating plants are shrimp heaven — shrimp graze biofilm off every leaf. Java moss and Christmas moss are the classics.
 - **Hardscape:** Cholla wood and driftwood grow biofilm fast and shrimp graze on them constantly. They also give shrimplets hiding places.
 - **Lid:** Required. Shrimp climb anything they can reach, and a shrimp on the floor is a dead shrimp.
-- **Light:** A gentle full-spectrum LED on a timer, about 6–8 hours a day, grows the plants and the biofilm without growing algae. Laurenvo's [18~70CM Super Bright Lamp LED Aquarium Light](https://www.laurenvo.com/product/1870cm-super-bright-lamp-led-aquarium-light/) ($4.96–$27.43) fits most beginner tanks.
+- **Light:** A gentle full-spectrum LED on a timer, about 6–8 hours a day, grows the plants and the biofilm without growing algae. The [Laurenvo Aqua Collection](https://www.laurenvo.com/product-category/laurenvo-aqua-collection/) has lighting and the other tank essentials for a beginner shrimp setup.
 
 ### Cycle first, then wait — the tank must be mature
 
