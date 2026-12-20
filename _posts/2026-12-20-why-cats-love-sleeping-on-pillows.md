@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Why Cats Love Sleeping on Pillows"
-date: 2026-12-20 08:00:00 -0500
+date: 2026-12-20 01:00:00 +0000
 categories: [cats]
 image: /assets/images/cat-pillow-sleeping-2026-12-20-portrait.webp
 description: "Why cats love sleeping on pillows: warmth, your scent, safety and a soft raised spot — plus how to give your cat a pillow of their own and when to see a vet."

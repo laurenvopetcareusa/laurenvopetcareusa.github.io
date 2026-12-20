@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Aquarium Plant Care for Beginners"
-date: 2026-12-20 08:00:00 -0500
+date: 2026-12-20 01:00:00 +0000
 categories: [aquarium]
 image: /assets/images/aquarium-plant-care-beginners-2026-12-20-portrait.webp
 description: "Aquarium plant care for beginners: easy low-tech plants, 6-8 hours of light, weekly fertilizer, root tabs, water changes, and fixing melt and algae."
